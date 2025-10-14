@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\Darnutzer\Desktop\C++\DSD.MathQuiz\DSD.MathQuiz\Main.cpp(21,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  DSD.MathQuiz.vcxproj -> C:\Users\Darnutzer\Desktop\C++\DSD.MathQuiz\x64\Debug\DSD.MathQuiz.exe
